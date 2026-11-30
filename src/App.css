@@ -1,0 +1,9 @@
+/* page-change curtain: black with a gold edge, sweeps away */
+.curtain {
+  position: fixed; inset: 0; z-index: 95; pointer-events: none;
+  background: var(--bg);
+  transform: translateY(-100%);
+}
+.curtain::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--gold-grad);
+}

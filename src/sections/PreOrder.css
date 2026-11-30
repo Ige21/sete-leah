@@ -1,0 +1,32 @@
+.preorder { padding-top: 12vh; padding-bottom: 12vh; }
+.po-top { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: end; margin-bottom: 64px; }
+.po-head .h-lg { margin: 12px 0 18px; }
+
+.po-current { display: grid; gap: 12px; padding: 24px; background: var(--bg-2); border-left: 4px solid var(--gold); }
+.po-current > span { font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
+.po-current figure { display: flex; align-items: center; gap: 12px; }
+.po-current img, .po-current i {
+  width: 56px; height: 42px; object-fit: cover; display: grid; place-items: center; font-style: normal;
+  background: var(--bg-3); font-family: var(--display); font-weight: 800; color: var(--gold);
+}
+.po-current figcaption { font-family: var(--display); font-weight: 700; font-size: 20px; text-transform: uppercase; }
+.po-current .btn { justify-self: start; margin-top: 6px; }
+
+.po-track { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; position: relative; }
+.po-track::before { content: ''; position: absolute; left: 0; right: 0; top: 34px; height: 2px; background: linear-gradient(90deg, var(--gold), rgba(214, 166, 58, 0.15)); }
+.po-track li { position: relative; display: grid; gap: 10px; align-content: start; }
+.po-num {
+  width: 70px; height: 70px; display: grid; place-items: center; background: var(--bg); border: 2px solid var(--gold);
+  font-family: var(--display); font-weight: 900; font-style: italic; font-size: 30px; color: var(--gold);
+  transform: skewX(-10deg); margin-bottom: 8px; position: relative; z-index: 1;
+}
+.po-track li:last-child .po-num { background: var(--gold-grad); color: #120e06; border-color: transparent; }
+.po-track h3 { font-family: var(--display); font-weight: 800; font-size: 26px; text-transform: uppercase; line-height: 1.05; }
+.po-track p { color: var(--muted); font-size: 15px; }
+
+@media (max-width: 900px) {
+  .po-top { grid-template-columns: 1fr; }
+  .po-track { grid-template-columns: 1fr 1fr; row-gap: 40px; }
+  .po-track::before { display: none; }
+}
+@media (max-width: 520px) { .po-track { grid-template-columns: 1fr; } }

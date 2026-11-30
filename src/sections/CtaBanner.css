@@ -1,0 +1,11 @@
+.cta-band { position: relative; overflow: hidden; background: var(--gold-grad); color: #120e06; }
+.cta-band img {
+  position: absolute; right: 0; top: 0; height: 100%; width: 48%; object-fit: cover;
+  clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%); mix-blend-mode: multiply; opacity: 0.85;
+}
+.cta-inner { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 28px; flex-wrap: wrap; padding-top: 70px; padding-bottom: 70px; }
+.cta-small { font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: 0.24em; text-transform: uppercase; }
+.cta-band h2 { font-family: var(--display); font-weight: 900; font-style: italic; text-transform: uppercase; font-size: clamp(38px, 5vw, 76px); line-height: 0.92; margin-top: 8px; }
+.cta-band h2 span { color: #fff; text-shadow: 0 2px 20px rgba(0, 0, 0, 0.25); }
+.cta-actions { display: flex; gap: 12px; flex-wrap: wrap; position: relative; z-index: 1; }
+@media (max-width: 800px) { .cta-band img { width: 100%; opacity: 0.25; clip-path: none; } }

@@ -1,0 +1,20 @@
+.loader {
+  position: fixed; inset: 0; z-index: 100; display: grid; place-items: center;
+  background: radial-gradient(circle at 50% 55%, #1d1709, var(--bg) 60%);
+}
+.ld-inner { display: grid; justify-items: center; }
+.ld-gauge { width: min(300px, 70vw); }
+.ld-track, .ld-fill { fill: none; stroke-width: 10; stroke-linecap: round; }
+.ld-track { stroke: var(--bg-3); }
+.ld-tick { stroke: rgba(255, 255, 255, 0.25); stroke-width: 2; }
+.ld-needle line { stroke: #fff; stroke-width: 3; stroke-linecap: round; }
+.ld-hub { fill: var(--gold); }
+.ld-speed {
+  margin-top: -36px; font-family: var(--display); font-weight: 800; font-style: italic; font-size: 64px; line-height: 1;
+  display: flex; align-items: baseline; gap: 6px;
+}
+.ld-speed small { font-size: 16px; font-style: normal; font-weight: 600; color: var(--muted); letter-spacing: 0.1em; }
+.ld-brand {
+  margin-top: 14px; font-family: var(--display); font-size: 15px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted);
+}
+.ld-brand b { font-weight: 800; letter-spacing: 0.12em; }

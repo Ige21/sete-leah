@@ -1,0 +1,21 @@
+.filters { display: grid; gap: 4px; padding: 20px; background: var(--bg-2); border-top: 4px solid var(--gold); }
+.fl-group { border: 0; border-bottom: 1px solid var(--line); padding: 14px 0 16px; display: grid; gap: 10px; }
+.fl-group legend {
+  float: left; width: 100%; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: baseline;
+  font-family: var(--display); font-size: 17px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 800;
+}
+.fl-group legend span { letter-spacing: 0; text-transform: none; font-weight: 600; color: var(--gold); font-size: 15px; }
+.fl-check { display: flex; align-items: center; gap: 12px; cursor: pointer; font-size: 15px; color: #d6cfc2; }
+.fl-check input { appearance: none; width: 20px; height: 20px; border: 2px solid #4a443b; display: grid; place-items: center; transition: all 0.2s; }
+.fl-check input:checked { background: var(--gold); border-color: var(--gold); }
+.fl-check input:checked::after { content: ''; width: 9px; height: 5px; border: 2px solid #120e06; border-top: 0; border-right: 0; transform: rotate(-45deg) translate(1px, -1px); }
+
+/* two overlapping sliders = dual range */
+.fl-range { position: relative; height: 28px; }
+.fl-range input { position: absolute; inset: 12px 0 auto; margin: 0; pointer-events: none; background: transparent; }
+.fl-range input:first-child { background: var(--bg-3); }
+.fl-range input::-webkit-slider-thumb { pointer-events: auto; }
+.fl-range input::-moz-range-thumb { pointer-events: auto; }
+
+.fl-group .chips button { padding: 6px 12px; font-size: 14px; }
+.fl-clear { justify-self: start; margin-top: 12px; font-family: var(--display); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); text-decoration: underline; text-underline-offset: 4px; }

@@ -1,0 +1,32 @@
+.finance { padding-top: 12vh; padding-bottom: 8vh; }
+.fs-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 18px; }
+.fs-card { padding: clamp(22px, 3.5vw, 40px); display: grid; gap: 22px; align-content: start; }
+.fs-card h3 { font-family: var(--display); font-weight: 900; font-style: italic; font-size: clamp(30px, 2.8vw, 42px); text-transform: uppercase; line-height: 1; }
+.fs-card h3 em { font-style: italic; background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+.calc { background: var(--bg-2); border: 1px solid var(--line); border-top: 4px solid var(--gold); }
+.fs-result { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 4px; }
+.fs-result > div { background: var(--bg-3); padding: 16px 18px; display: grid; gap: 2px; }
+.fs-result span { font-family: var(--display); font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.fs-result strong { font-family: var(--display); font-weight: 800; font-size: 24px; }
+.fs-result .big { background: var(--gold-grad); color: #120e06; }
+.fs-result .big span { color: #3a2a08; }
+.fs-result .big strong { font-size: 32px; font-style: italic; font-weight: 900; }
+.calc .btn { justify-self: start; }
+.fs-note { font-size: 13px; color: var(--muted); }
+
+.swap { position: relative; overflow: hidden; padding: 0; background: #000; }
+.swap > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55; }
+.swap::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(10, 9, 8, 0.3), rgba(10, 9, 8, 0.95) 55%); }
+.swap-body { position: relative; z-index: 2; padding: clamp(22px, 3.5vw, 40px); display: grid; gap: 18px; align-content: end; min-height: 100%; }
+.swap ol { list-style: none; counter-reset: s; display: grid; gap: 8px; }
+.swap ol li {
+  counter-increment: s; display: flex; gap: 12px; align-items: baseline; color: #e2dbcf;
+  font-family: var(--display); font-weight: 600; font-size: 19px; text-transform: uppercase; letter-spacing: 0.04em;
+}
+.swap ol li::before { content: counter(s, decimal-leading-zero); font-weight: 900; font-style: italic; color: var(--gold); }
+.swap .field input { background-color: rgba(10, 9, 8, 0.7); }
+.swap .btn { justify-self: start; }
+
+@media (max-width: 900px) { .fs-grid { grid-template-columns: 1fr; } .swap { min-height: 600px; } }
+@media (max-width: 520px) { .fs-result { grid-template-columns: 1fr 1fr; } .fs-result .big { grid-column: 1 / -1; } }

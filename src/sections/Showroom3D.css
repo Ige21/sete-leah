@@ -1,0 +1,27 @@
+.showroom3d {
+  padding: 12vh 0 10vh; overflow: hidden;
+  background:
+    radial-gradient(ellipse 60% 45% at 50% 58%, rgba(214, 166, 58, 0.22), transparent 70%),
+    linear-gradient(180deg, var(--bg), #0f0c08 50%, var(--bg));
+}
+.s3-head { text-align: center; display: grid; justify-items: center; }
+.s3-head .h-lg { margin-top: 10px; }
+.s3-stage { position: relative; height: min(62vh, 560px); cursor: grab; margin-top: 10px; }
+.s3-stage:active { cursor: grabbing; }
+.s3-stage.fallback img { width: min(800px, 90vw); height: 100%; object-fit: cover; margin: 0 auto; }
+.s3-floor {
+  height: 2px; margin: -40px auto 0; width: min(900px, 80vw);
+  background: linear-gradient(90deg, transparent, var(--gold), transparent); box-shadow: 0 0 40px 6px rgba(214, 166, 58, 0.45);
+}
+.s3-caption {
+  display: flex; align-items: center; justify-content: center; gap: 28px; flex-wrap: wrap; margin-top: 40px;
+}
+.s3-count { font-family: var(--display); font-size: 18px; color: var(--muted); }
+.s3-count b { font-size: 34px; font-style: italic; color: var(--text); }
+.s3-car { display: grid; line-height: 1.05; animation: s3In 0.5s var(--ease); min-width: 220px; }
+.s3-car span { font-family: var(--display); font-size: 15px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
+.s3-car strong { font-family: var(--display); font-weight: 900; font-style: italic; font-size: 36px; text-transform: uppercase; }
+.s3-price { font-family: var(--display); font-weight: 900; font-style: italic; font-size: 44px; }
+@keyframes s3In { from { opacity: 0; transform: translateX(20px); } }
+.s3-hint { text-align: center; margin-top: 18px; font-family: var(--display); font-size: 14px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }
+@media (max-width: 700px) { .s3-stage { height: 46vh; min-height: 300px; } .s3-caption { gap: 14px; } }

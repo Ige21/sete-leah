@@ -1,0 +1,35 @@
+.cd { position: fixed; inset: 0; z-index: 80; }
+.cd-backdrop { position: absolute; inset: 0; background: rgba(0, 0, 0, 0.7); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+.cd-panel {
+  position: absolute; top: 0; right: 0; bottom: 0; width: min(600px, 100%);
+  background: var(--bg-2); overflow-y: auto; overscroll-behavior: contain; border-left: 4px solid var(--gold);
+}
+.cd-close {
+  position: absolute; top: 16px; right: 16px; z-index: 2; width: 48px; height: 48px;
+  background: var(--bg); color: var(--gold); border: 2px solid var(--gold); font-size: 18px;
+}
+.cd-close:hover { background: var(--gold); color: #120e06; }
+
+.cd-gallery { position: relative; aspect-ratio: 16 / 11; overflow: hidden; background: var(--bg-3); }
+.cd-gallery img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.5s; }
+.cd-gallery img.on { opacity: 1; }
+.cd-thumbs { display: flex; gap: 8px; padding: 12px 28px 0; }
+.cd-thumbs button { width: 80px; height: 56px; overflow: hidden; opacity: 0.45; border: 2px solid transparent; transition: all 0.2s; }
+.cd-thumbs button.on { opacity: 1; border-color: var(--gold); }
+.cd-thumbs img { width: 100%; height: 100%; object-fit: cover; }
+
+.cd-body { padding: 22px 28px 36px; display: grid; gap: 14px; }
+.cd-note { font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); }
+.cd-body h2 { font-family: var(--display); font-weight: 900; font-style: italic; font-size: clamp(38px, 5vw, 54px); text-transform: uppercase; line-height: 0.92; }
+.cd-body h2 em { color: var(--muted); font-size: 0.6em; }
+.cd-price { font-family: var(--display); font-weight: 900; font-style: italic; font-size: 52px; line-height: 1; background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; justify-self: start; }
+.cd-finance { padding: 14px 16px; background: var(--bg-3); border-left: 3px solid var(--gold); font-size: 14px; color: var(--muted); }
+.cd-finance strong { color: var(--text); }
+.cd-finance a { margin-left: 8px; color: var(--gold); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+.cd-specs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+.cd-specs > div { padding: 12px 14px; background: var(--bg-3); display: grid; gap: 2px; }
+.cd-specs span { font-family: var(--display); font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.cd-specs b { font-weight: 500; font-size: 15px; }
+.cd-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+.cd-small { font-size: 12px; color: var(--muted); }

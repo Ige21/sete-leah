@@ -1,0 +1,20 @@
+.footer { background: #050404; color: var(--text); padding-top: 12vh; padding-bottom: 28px; border-top: 4px solid; border-image: var(--gold-grad) 1; }
+.ft-cta { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; flex-wrap: wrap; padding-bottom: 9vh; border-bottom: 1px solid var(--line); }
+.ft-cta .display { font-family: var(--display); font-weight: 800; text-transform: uppercase; line-height: 0.9; font-size: clamp(48px, 8vw, 128px); }
+.ft-cta em { font-style: italic; background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ft-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.ft-actions .light { background: transparent; color: var(--text); box-shadow: inset 0 0 0 2px var(--gold); clip-path: none; }
+
+.ft-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; padding: 56px 0; }
+.ft-grid p { color: var(--muted); max-width: 32ch; margin-top: 14px; }
+.ft-grid .ft-muted { font-size: 14px; margin-top: 6px; }
+.ft-grid h5 { font-family: var(--display); font-size: 16px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: 14px; }
+.ft-grid a { display: block; margin-bottom: 8px; color: #cfc8bb; transition: color 0.2s; }
+.ft-grid a:hover { color: var(--gold-light); }
+.ft-ig { display: inline-flex !important; align-items: center; gap: 8px; }
+.ft-ig svg { width: 18px; height: 18px; }
+
+.ft-bottom { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 13px; color: #6d665b; padding-top: 24px; border-top: 1px solid var(--line); }
+
+@media (max-width: 900px) { .ft-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .ft-grid { grid-template-columns: 1fr; } }

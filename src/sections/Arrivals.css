@@ -1,0 +1,5 @@
+.arrivals { padding-top: 10vh; padding-bottom: 12vh; }
+.arrivals-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.arrivals-more { display: flex; justify-content: center; margin-top: 48px; }
+@media (max-width: 1000px) { .arrivals-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 620px) { .arrivals-grid { grid-template-columns: 1fr; } }

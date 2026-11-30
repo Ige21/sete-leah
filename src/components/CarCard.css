@@ -1,0 +1,32 @@
+.car-card {
+  cursor: pointer; background: var(--bg-2); border: 1px solid var(--line); display: flex; flex-direction: column; height: 100%;
+  transition: border-color 0.3s, transform 0.4s var(--ease), box-shadow 0.4s;
+}
+.car-card:hover { border-color: rgba(214, 166, 58, 0.6); transform: translateY(-6px); box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.9); }
+.cc-media { position: relative; aspect-ratio: 16 / 11; overflow: hidden; background: var(--bg-3); }
+.cc-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.9s var(--ease), opacity 0.5s; }
+.cc-media .cc-alt { opacity: 0; }
+.car-card:hover .cc-media img { transform: scale(1.06); }
+.car-card:hover .cc-alt { opacity: 1; }
+.cc-tag {
+  position: absolute; top: 14px; left: 0; padding: 6px 14px 6px 12px; background: var(--bg); color: var(--gold);
+  font-family: var(--display); font-weight: 700; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+}
+.cc-price {
+  position: absolute; right: 0; bottom: 0; padding: 8px 18px 8px 24px; background: var(--gold-grad); color: #120e06;
+  font-family: var(--display); font-weight: 900; font-style: italic; font-size: 28px; line-height: 1;
+  clip-path: polygon(14px 0, 100% 0, 100% 100%, 0 100%);
+}
+.cc-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.cc-year { font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+.car-card h3 { font-family: var(--display); font-weight: 900; font-size: 34px; text-transform: uppercase; line-height: 0.95; }
+.car-card h3 em { font-style: italic; color: var(--muted); font-weight: 700; font-size: 0.7em; }
+.cc-specs { list-style: none; display: grid; grid-template-columns: 1.3fr 1fr 0.8fr; gap: 8px; margin-top: 10px; padding: 12px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.cc-specs li { display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cfc8bb; line-height: 1.2; }
+.cc-specs svg { width: 18px; height: 18px; color: var(--gold); flex: none; }
+.cc-actions { display: flex; gap: 10px; margin-top: auto; padding-top: 14px; }
+.cc-view { flex: 1; padding: 12px 18px; font-size: 16px; }
+.cc-wa { width: 48px; display: grid; place-items: center; border: 2px solid #25d366; color: #25d366; transition: all 0.2s; }
+.cc-wa svg { width: 22px; height: 22px; }
+.cc-wa:hover { background: #25d366; color: #fff; }

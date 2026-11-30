@@ -1,0 +1,14 @@
+.cursor {
+  position: fixed; top: 0; left: 0; z-index: 120; pointer-events: none;
+  width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%;
+  background: var(--gold); display: grid; place-items: center;
+  transition: width 0.35s var(--ease), height 0.35s var(--ease), margin 0.35s var(--ease), background 0.3s;
+}
+.cursor span {
+  font-family: var(--display); font-size: 15px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
+  color: #120e06; opacity: 0; transition: opacity 0.2s;
+}
+.cursor.link { width: 36px; height: 36px; margin: -18px 0 0 -18px; background: rgba(214, 166, 58, 0.3); }
+.cursor.labelled { width: 84px; height: 84px; margin: -42px 0 0 -42px; background: var(--gold-grad); }
+.cursor.labelled span { opacity: 1; }
+@media (hover: none) { .cursor { display: none; } }
